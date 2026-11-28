@@ -1,22 +1,9 @@
-class CSStudent:
-    stream = 'cse'   # Class Variable
-    roomNo = 108
+class Person:
+  def __init__(self, name, age):
+    self.name = name
+    self.age = age
 
-    def __init__(self,name,roll):
-        self.name = name
-        self.roll = roll
+p1 = Person("Emil", 36)
 
-a = CSStudent('Amit',1)
-b = CSStudent('Nat',2)
-
-a.stream = 'ece'
-
-print(a.stream)
-print(b.stream)
-
-
-print(a.stream)
-print(b.stream)
-print(a.name)
-print(b.name)
-print(a.roomNo)
+print(p1.name)
+print(p1.age)
